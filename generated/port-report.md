@@ -1,6 +1,6 @@
 # Port report
 
-- upstream: exteraless@921ba32a8
+- upstream: exteraless@5e712e23b
 - files: 24
 - result: OK
 
@@ -24,9 +24,9 @@
 - config: 32 keys, getters [md3Player, md3MiniPlayer], lists [playerStyleItems]
 - strings: 'PlayOnce' is missing in inugram, shipped from exteraless
 - strings: 104 keys, languages [en, ar, es, fa, in, it, ja, ko, pl, pt, ru, tr, uk, zh]
-- fix PlayerSheet:768: dropped `@Override` of fork-only onCustomBackStarted
-- fix PlayerSheet:795: dropped `@Override` of fork-only onCustomBackProgressed
-- fix PlayerSheet:805: dropped `@Override` of fork-only onCustomBackCancelled
+- fix PlayerSheet:783: dropped `@Override` of fork-only onCustomBackStarted
+- fix PlayerSheet:810: dropped `@Override` of fork-only onCustomBackProgressed
+- fix PlayerSheet:820: dropped `@Override` of fork-only onCustomBackCancelled
 - fix SeekableFragmentsExtractorsFactory:102: dropped throws of read (stripped by R8 in the base method)
 - compile pass 1: auto-fixed 4 error(s)
 - fix SeekableFragmentsExtractorsFactory:106: rethrow checked exceptions sneakily
