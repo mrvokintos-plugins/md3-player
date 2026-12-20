@@ -16,6 +16,9 @@ fqn tw.nekomimi.nekogram.helpers.MonetHelper md3player.compat.MonetHelper
 fqn tw.nekomimi.nekogram.helpers.TypefaceHelper md3player.compat.TypefaceHelper
 fqn xyz.nextalone.nagram.NaConfig md3player.compat.NaConfig
 
+# use the OkHttp shipped with Inugram for online lyrics
+fqn tw.nekomimi.nekogram.utils.HttpClient.INSTANCE.getInstance().newBuilder() md3player.compat.LyricsHttp.newBuilder()
+
 # fork-only additions to stock classes
 field NotificationCenter.audioInfoLoaded md3player.compat.MediaCompat.AUDIO_INFO_LOADED
 field AudioPlayerAlert.PLAY_ONCE md3player.compat.MediaCompat.PLAY_ONCE
